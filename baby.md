@@ -2,7 +2,7 @@
 
 <a href="cass.jpg"><img src="cass.jpg" width="300"></a>
 
-He came a little early and is still in the NICU, but doing really great and gaining plenty of weight. It was a bit of a nervous pregnancy with Cass being so tiny (born at 3 lbs 10 oz), so we opted to plan a shower once he's home with us. That'll be whenever he’s taking 100% of his milk by mouth rather than by tube. Maybe late August? Maybe September? In the meantime, we’re visiting him daily for lots of love and skin-to-skin time. Natalie’s taking time to heal and Adam’s home from work for three months. All good things.  
+He came a little early and had to spend three weeks in the NICU to grow and learn to feed by mouth. Ha's home now, doing really great, and gaining plenty of weight. It was a bit of a nervous pregnancy with Cass being so tiny (born at 3 lbs 10 oz), so we opted to plan a shower once he was home safe. Natalie’s taking time to heal and Adam’s home from work for three months. All good things.  
 
  <a href="nat.jpg"><img src="nat.jpg" width="300"></a>  
 
