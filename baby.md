@@ -2,7 +2,7 @@
 
 <a href="cass.jpg"><img src="cass.jpg" width="300"></a>
 
-He came a little early and had to spend three weeks in the NICU to grow and learn to feed by mouth. Ha's home now, doing really great, and gaining plenty of weight. It was a bit of a nervous pregnancy with Cass being so tiny (born at 3 lbs 10 oz), so we opted to plan a shower once he was home safe. Natalie’s taking time to heal and Adam’s home from work for three months. All good things.  
+He came a little early and had to spend three weeks in the NICU to grow and learn to feed by mouth. He's home now, doing really great, and gaining plenty of weight. It was a bit of a nervous pregnancy with Cass being so tiny (born at 3 lbs 10 oz), so we opted to plan a shower once he was home safe. Natalie’s taking time to heal and Adam’s home from work for three months. All good things.  
 
  <a href="nat.jpg"><img src="nat.jpg" width="300"></a>  
 
